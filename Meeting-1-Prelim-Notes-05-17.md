@@ -21,3 +21,5 @@
 ## roadblocks
 
 * TODO:
+
+* figure out how to spin up terminal sessions
