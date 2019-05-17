@@ -22,4 +22,6 @@
 
 * TODO:
 
+* socket programming
+
 * figure out how to spin up terminal sessions
